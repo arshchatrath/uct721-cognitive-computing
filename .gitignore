@@ -1,0 +1,27 @@
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+*.part
+*.tmp
+
+# Local source files refreshed from dataset publishers.
+/*.zip
+!/oahega-v2-benchmark.zip
+!/ravdess.zip
+/*.npz
+!/spgc-stack-v3-[1-4].npz
+!/ravdess-mel64-mfcc-v1.npz
+/*.csv
+/*.dat
+/*.xlsx
+/*.xls
+/tweeteval-*.txt
+/who-*.html
+/Assignment *.png
+/data/
